@@ -1,0 +1,240 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap");
+
+body {
+  font-family: "Lexend Deca", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  width: 100%;
+  height: 100%;
+}
+
+.result {
+  background: linear-gradient(
+    0deg,
+    rgb(55, 48, 255) 0%,
+    rgb(55, 48, 255) 30%,
+    rgba(119, 69, 255, 0.89) 100%
+  );
+  display: flex;
+  flex-direction: column;
+  gap: clamp(30px, 5vh, 80px);
+  align-items: center;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.result p:first-child {
+  font-size: 1rem;
+  color: aliceblue;
+}
+
+.score {
+  --radius: clamp(140px, 22vw, 200px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--radius);
+  height: var(--radius);
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.151) 0%,
+    rgba(255, 255, 255, 0) 81%
+  );
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.score p {
+  color: #e7e7e7dc;
+  margin: 0;
+}
+
+.rating {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.rating h2 {
+  color: aliceblue;
+  font-weight: 400;
+  margin: 0;
+}
+
+.rating p {
+  color: #ffffffd8;
+  font-size: 0.9rem;
+  margin-bottom: 3dvh;
+  padding: 0 10vw;
+  line-height: 1.5;
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 3vh;
+  padding: 5vw;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.summary h2 {
+  text-align: left;
+  width: 100%;
+  color: rgba(34, 34, 88, 0.856);
+  font-weight: 600;
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+  margin: 0;
+}
+
+.details-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5vh;
+  width: 100%;
+}
+
+.right-side {
+  text-align: right;
+  margin-right: 30px;
+}
+
+.left-side {
+  margin-left: 30px;
+}
+
+h1 {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+  z-index: 1;
+  color: whitesmoke;
+  margin: 0;
+  font-size: clamp(3.5rem, 6vw, 7rem);
+}
+
+.reaction,
+.memory,
+.verbal,
+.visual {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  height: clamp(40px, 8vh, 150px);
+  border-radius: 20px;
+}
+
+.reaction {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 179, 194, 0.562) 0%,
+    rgba(207, 161, 161, 0.247) 100%
+  );
+}
+
+.memory {
+  background: linear-gradient(
+    90deg,
+    rgba(247, 226, 168, 0.466) 0%,
+    rgb(255, 255, 227) 100%
+  );
+}
+
+.verbal {
+  background: linear-gradient(
+    90deg,
+    rgba(203, 255, 196, 1) 0%,
+    rgba(239, 255, 232, 0.74) 100%
+  );
+}
+
+.visual {
+  background: linear-gradient(
+    90deg,
+    rgba(196, 203, 255, 0.603) 0%,
+    rgba(189, 203, 255, 0.24) 100%
+  );
+}
+
+.reaction i {
+  color: rgba(255, 92, 27, 0.637);
+}
+.memory i {
+  color: rgba(224, 172, 1, 0.993);
+}
+.verbal i {
+  color: rgba(8, 209, 59, 0.829);
+}
+.visual i {
+  color: rgba(0, 0, 139, 0.651);
+}
+
+.right-side span:first-child {
+  font-weight: 700;
+  color: rgb(34, 34, 88);
+}
+
+.right-side span:last-child {
+  color: rgba(129, 129, 145, 0.842);
+}
+
+.reaction .left-side span {
+  color: rgb(255, 103, 103);
+}
+.memory .left-side span {
+  color: rgb(181, 130, 0);
+}
+.verbal .left-side span {
+  color: rgb(0, 153, 0);
+}
+.visual .left-side span {
+  color: rgb(0, 0, 153);
+}
+
+.btn {
+  background-color: rgb(15, 14, 61);
+  cursor: pointer;
+  color: white;
+  text-align: center;
+  border: none;
+  border-radius: 25px;
+  width: 90%;
+  padding: 20px;
+  font-size: 1rem;
+  font-family: "Lexend Deca", sans-serif;
+  transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: rgb(44, 37, 255);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+

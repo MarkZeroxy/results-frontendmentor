@@ -1,0 +1,43 @@
+@media (min-width: 768px) {
+  body {
+background: linear-gradient(180deg,rgba(63, 94, 251, 0.3) 0%, rgba(252, 70, 107, 0.3) 100%);
+
+  }
+
+  .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    width: auto;
+    height: auto;
+    background-color: #fff;
+    box-shadow: 0px 0px 120px rgba(0, 0, 0, 0.3);
+  }
+
+  .result,
+  .summary {
+    flex-direction: column;
+    height: 70vh;
+    width: 40vw;
+    border-radius: 40px;
+    max-width: 550px;
+  }
+
+  .result {
+    gap: clamp(20px, 7vh, 90px);
+    justify-content: center;
+  }
+
+  .summary {
+    justify-items: center;
+  }
+}
+
+@media (min-width: 1300px) {
+  .result,
+  .summary {
+    max-width: 550px;
+  }
+}
